@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35506.116 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Практическая 13", "Практическая 13\Практическая 13.csproj", "{8C0B3968-7308-40B6-9BAA-CB52E70487C2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArrayManager", "ArrayManager\ArrayManager.csproj", "{2040C8DA-7388-425E-8F4B-F9C77EF957E7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Calculator", "Calculator\Calculator.csproj", "{A5F3D81C-5A70-40FC-A176-9CF6F163B250}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8C0B3968-7308-40B6-9BAA-CB52E70487C2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8C0B3968-7308-40B6-9BAA-CB52E70487C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8C0B3968-7308-40B6-9BAA-CB52E70487C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8C0B3968-7308-40B6-9BAA-CB52E70487C2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2040C8DA-7388-425E-8F4B-F9C77EF957E7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2040C8DA-7388-425E-8F4B-F9C77EF957E7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2040C8DA-7388-425E-8F4B-F9C77EF957E7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2040C8DA-7388-425E-8F4B-F9C77EF957E7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A5F3D81C-5A70-40FC-A176-9CF6F163B250}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A5F3D81C-5A70-40FC-A176-9CF6F163B250}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A5F3D81C-5A70-40FC-A176-9CF6F163B250}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A5F3D81C-5A70-40FC-A176-9CF6F163B250}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
